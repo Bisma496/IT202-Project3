@@ -1,13 +1,29 @@
-# Assignment 5 - Simple Chat Application
+# IT 202 - Project 3: Simple Chat Application
 
-## Setup
-1. Run database.sql in your assigned MySQL database (phpMyAdmin SQL tab or MySQL command line).
-2. Edit config.php on the server with your actual database host, database name, username and password. The host shown is a placeholder to verify against NJIT instructions.
-3. Upload index.php, chat.php, db.php, config.php, script.js and style.css to public_html/assignment5 using Cyberduck. Do not upload actual database credentials to GitHub or Canvas. Keep the placeholder version of config.php in the submitted source.
-4. Open https://web.njit.edu/~bt336/assignment5/ (verify this URL after uploading).
+For this project, I created a simple chat application using PHP, MySQL, SQL, AJAX, HTML, CSS and JavaScript.
+
+The application allows users to enter their username and password, send messages and receive messages from another user. The messages automatically update without refreshing the page.
+
+## Live Website
+
+https://web.njit.edu/~bt336/MOU_Project3/
+
+## Test Accounts
+
+| Username | Password |
+|---|---|
+| joe | joe123 |
+| moe | moe123 |
+| sam | sam123 |
 
 ## Testing
-Open the page in two browser windows. Use joe / joe123 in one and moe / moe123 in the other. In each window enter the other user's name and click Listen. Type a message; it should appear in the other window automatically. Try an incorrect password and an unknown listener name. The table stores the latest message per user, not message history. Demo messages are visible to anyone who can access the application; do not use personal information.
 
-## Submission
-Upload the source files (including database.sql and placeholder config.php) and verified live URL to Canvas and GitHub. Add the verified live URL to this README before submitting.
+I tested the application using two different browser tabs with Joe and Moe. Both users were able to send and receive messages automatically.
+
+I used the NJIT terminal to create my database table and Cyberduck to upload my project files to AFS.
+
+## Database
+
+The database contains three fields: username, user_password and chat_message.
+
+The database password is not included in this repository for security reasons. The database settings need to be entered in config.php before running the project on another server.
